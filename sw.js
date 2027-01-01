@@ -1,5 +1,9 @@
-const CACHE = 'bbb531-v6';
-const URLS = ['./', './index.html'];
+// Suba a versão do cache a cada mudança no app: tudo é servido do cache primeiro.
+const CACHE = 'bbb531-v7';
+const URLS = ['./', './index.html', './manifest.json', './icon-180.png', './icon-512.png',
+  './vendor/react-18.3.1.production.min.js',
+  './vendor/react-dom-18.3.1.production.min.js',
+  './vendor/babel-standalone-7.29.21.min.js'];
 
 self.addEventListener('install', function(e) {
   e.waitUntil(
